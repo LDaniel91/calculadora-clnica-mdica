@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora Clínica Médica</string>
+    <string name="titulo_app">Calculadora Clínica Médica</string>
+    <string name="label_edad">Edad (años):</string>
+    <string name="hint_edad">Introduce la edad en años</string>
+    <string name="label_sexo">Sexo:</string>
+    <string name="label_peso">Peso (kg):</string>
+    <string name="hint_peso">Introduce el peso en kilogramos</string>
+    <string name="label_talla">Talla (cm):</string>
+    <string name="hint_talla">Introduce la talla en centímetros</string>
+    <string name="label_creatinina">Creatinina sérica (mg/dL):</string>
+    <string name="hint_creatinina">Opcional. Dejar en blanco para omitir</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="btn_limpiar">Limpiar</string>
+    <string name="advertencia">Herramienta de apoyo clínico. No sustituye el juicio médico. No introducir datos personales de pacientes.</string>
+
+    <string-array name="sexo_array">
+        <item>Hombre</item>
+        <item>Mujer</item>
+    </string-array>
+</resources>
